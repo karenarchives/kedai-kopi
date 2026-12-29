@@ -1,3 +1,5 @@
+![Kedai Kopi](screenshots/banner.svg)
+
 # ☕ Kedai Kopi
 
 ![Laravel](https://img.shields.io/badge/Laravel-FF2D20?style=for-the-badge&logo=laravel&logoColor=white)
@@ -16,6 +18,14 @@ Website kedai kopi yang dibangun dengan framework [Laravel](https://laravel.com)
 
 ### 📋 Halaman Menu
 ![Halaman Menu](screenshots/menu.png)
+
+## ✨ Fitur
+
+- 🧭 Navigasi ke Menu, Tentang, dan Lokasi
+- 🕘 Keterangan status buka atau tutup kedai
+- 🔎 Filter menu: Semua, Kopi, dan Non-kopi
+- 💰 Daftar menu lengkap dengan deskripsi, harga, dan tombol tambah
+- 🥤 Ilustrasi gelas untuk menu yang dipilih
 
 ## 🛠️ Teknologi
 
