@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="360" viewBox="0 0 1200 360" role="img" aria-label="Kedai Kopi">
+  <style>
+    .s{stroke:#cfd3da;stroke-width:9;stroke-linecap:round;fill:none;animation:u 2.4s ease-in-out infinite}
+    .b{animation-delay:.4s}.c{animation-delay:.8s}
+    @keyframes u{0%{opacity:0;transform:translateY(12px)}50%{opacity:1}100%{opacity:0;transform:translateY(-14px)}}
+    text{font-family:'Segoe UI',Helvetica,Arial,sans-serif}
+  </style>
+  <rect x="6" y="6" width="1188" height="348" rx="22" fill="#fafafa" stroke="#4a2c1d" stroke-width="12"/>
+  <text x="80" y="150" font-size="76" font-weight="800" fill="#111827">Kedai Kopi</text>
+  <text x="82" y="205" font-size="30" fill="#111827">Kopi enak buat nugas sampai malam.</text>
+  <text x="82" y="252" font-size="22" fill="#6b7280">Laravel · Blade · Vite · Vercel</text>
+  <path class="s" d="M933 52l5 30"/><path class="s b" d="M968 48l4 34"/><path class="s c" d="M1003 54l3 30"/>
+  <clipPath id="g"><path d="M880 100H1060V260Q1060 310 1010 310H930Q880 310 880 260Z"/></clipPath>
+  <g clip-path="url(#g)">
+    <rect x="880" y="112" width="180" height="50" fill="#4a2c1d"/>
+    <rect x="880" y="162" width="180" height="108" fill="#f1e6d2"/>
+    <rect x="880" y="270" width="180" height="40" fill="#c67a24"/>
+  </g>
+  <path d="M880 100V260Q880 310 930 310H1010Q1060 310 1060 260V100" fill="none" stroke="#111827" stroke-width="7"/>
+</svg>
